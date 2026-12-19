@@ -1,0 +1,13 @@
+{
+  "smoke": true,
+  "device": "cpu",
+  "lanes": 1,
+  "signature": "bf64ecf07707fe0d0baca11a284b250f7e0f51f1afa472553c7ea367a4cb3640",
+  "torch": "2.11.0+cu130",
+  "numpy": "2.4.4",
+  "python": "3.13.12",
+  "gpu_names": [],
+  "start": 1797721786.7728336,
+  "train_until": 1797723586.7728336,
+  "end": 1797725386.7728336
+}

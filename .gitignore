@@ -1,0 +1,8 @@
+results/
+__pycache__/
+.venv/
+*.tmp
+*.log
+data/shards/
+.env
+.cache/

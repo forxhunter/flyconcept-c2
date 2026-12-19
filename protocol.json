@@ -1,0 +1,13 @@
+{
+ "name":"FlyConcept-C2-v1","training_hours":56,"total_hours":60,
+ "seeds":[5201,5202,5203,5204,5205,5206,5207,5208],
+ "batch":512,"eval_batch":256,"steps":[1024,4096,16384,65536,262144],
+ "models":["rel_m1","rel_m1_easy","rel_m1_spaced","rel_m1_reverse","rel_m1_protect","rel_m1_tail",
+ "rel_m1_s16k","rel_m1_s64k","rel_m1_s256k","rel_m1_s1m","rel_m1_s4m","rel_m1_fresh",
+ "flat_m1","rel_vote","rel_lstm","rel_lstm_easy","rel_transformer","rel_transformer_easy","rel_gru"],
+ "lr":0.0005,"clip":1.0,"noise":0.05,"checkpoint":500,"log":100,
+ "train_n":16777216,"valid_n":4096,"test_n":4096,
+ "test_sets":["id","compose","parity","count","noise","fly"],"primary_step":4096,
+ "primary":"rel_m1_easy minus rel_m1 on compose.unseen, all seeds paired at 4096",
+ "pool_caps":{"s16k":16384,"s64k":65536,"s256k":262144,"s1m":1048576,"s4m":4194304}
+}

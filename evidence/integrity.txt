@@ -1,0 +1,7 @@
+training rows: 16777216 unique training rules: 23568 eight digests OK
+valid 2366 rules
+id 2363 rules
+compose 2332 rules
+count 1396 rules
+parity 494 rules
+matched four schedules at every milestone

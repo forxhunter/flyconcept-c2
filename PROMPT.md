@@ -1,0 +1,1 @@
+请进入 flyconcept-c2 私有仓库的 main 分支或解压随附的 flyconcept-c2.zip，读 KICKOFF.md 顶部 RESTART HERE 和 AGENT.md。按顺序执行 T101、T102，单节点 8 张 H100，一次提交。默认离线重建数据，无须共享凭据。已存在作业先查状态，沿用同一 C2_OUT，不重复启动。回报作业号，完成后返回 T102/report.md、配套结果和原始目录位置。

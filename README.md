@@ -1,0 +1,10 @@
+# FlyConcept C2
+
+从 [KICKOFF.md](KICKOFF.md) 开始。交接时使用 [PROMPT.md](PROMPT.md)。这是独立实验，保留旧版。
+
+- [运行约定](AGENT.md) 与 [T101](tasks/T101.md)、[T102](tasks/T102.md)
+- [研究设计](PROTOCOL.zh.md) 与 [19 组配置](matrix.csv)
+- [数据获取与离线重建](DATA.md)
+- [验收记录](evidence/README.md)
+
+私有项目。合成训练规格可离线重建。带宽受限时无需额外下载。工作目录内不应保存认证令牌。
