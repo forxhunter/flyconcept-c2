@@ -1,18 +1,20 @@
 # RESTART HERE
 
-请从仓库根目录执行 C2，一次提交，按顺序完成 T101 和 T102。先读 [AGENT.md](AGENT.md)。这是独立扩展，不需要把 C1 的模型或数据放进来，也不改写原研究。默认数据可以离线恢复。任务预算为单节点 8 张 H100，正式训练最多 56 小时，训练和评估合计最多 60 小时。
+先读 [AGENT.md](AGENT.md)。C2 独立执行，单节点八张 H100。新任务使用下面的验收入口。无需下载其他项目或提供 HF 凭据。
 
-1. 先确认是否已有同一任务或上次结果。保持相同持久目录 `C2_OUT`，默认目录为当前项目下的 results。已有任务正在运行，只查状态。有 T102/COMPLETE 则核对后回报，不重复提交。
-2. 按 [T101](tasks/T101.md) 准备含 CUDA PyTorch 的 Python 环境。若有 Slurm，在根目录执行一次 `sbatch job.slurm`，可通过 sbatch 参数指定必要的分区、账户和八卡资源名。不要用 8 个 sbatch 或 8 个 torchrun 启动此脚本。
-3. 若已经获得一台八卡节点的持久会话，改用下面的三条命令。与 Slurm 方案二选一，任一步失败即停止。
+1. 按 [T101](tasks/T101.md) 选好环境，固定持久目录 `C2_OUT`，默认是仓库下的 results。先查队列及 `bash health.sh status`。已有作业只监控，已有结果只验收。同一目录不重复提交。没有运行中的作业时才更新代码。
+2. **只选一个入口**。Slurm 从仓库根目录执行 `sbatch verified.slurm`，分区、账户、八卡资源参数按集群设置。已在分配好的八卡节点持久会话则执行 `bash health.sh run`。自动按预检、T101、深度验收、T102、交付验收执行，出错停止。不要另跑旧入口或再启动八个副本。
+3. 回报作业号、实际卡型、目录和阶段。排队查 `squeue -j 作业号`，作业输出在 c2-作业号.log。另开会话使用相同目录和环境，执行 `bash health.sh status`。首批模型到 200 步后确认进展，500 步存档落盘后执行 `bash health.sh deep`。无需等完整训练结束才发现异常。
+4. 正式训练最多 56 小时，含评估通常最多 60 小时。按 [T102](tasks/T102.md) 恢复和交付。查看日志末尾 `PASS COMPLETE` 和数据量判读，或单独执行 `bash health.sh final`。返回中文报告、配套表格、验收输出与原始目录。保留未完成档位及异常。
 
-```bash
-set -euo pipefail
-bash start.sh check
-bash start.sh smoke
-bash start.sh launch
-```
+|状态|含义和动作|
+|---|---|
+|NOT_STARTED，退出 2|所查目录没有正式运行记录。先查队列、C2_OUT、预检日志和 T101|
+|WARMUP_OR_TRANSITION，退出 2|正在初始化、换模型或首个存档待写。等下一次进度再查|
+|PASS SMOKE_ONLY|仅小样本链路通过，尚不能宣布正式训练运行|
+|RUNNING 或 EVALUATING，退出 0|分卡查看模型、步数、损失、更新时间及速度。deep 在训练有存档后还显示 Adam_step|
+|STOPPED、STALE、EXPIRED，退出 3|管理器停工、单卡久无新事件或超时。查对应 T101 或 T102 下的 lane编号.log，禁止盲目重提|
+|FAIL，退出 4|检查器发现输入、优化器、结果或环境错误，带上首个错误回报。其他非零退出也需查日志|
+|PASS COMPLETE|已封存档通过检查。PRIMARY_INCOMPLETE 表示没有主比较，INSUFFICIENT_COVERAGE 表示无法判断数据量|
 
-4. 回报作业号、实际卡型、状态和输出路径。按 [T102](tasks/T102.md) 监控和恢复。输出目录下的 T102/report.md 为最终中文报告。等待完整结果，不能仅凭提交回执判定完成。
-
-[实验设计](PROTOCOL.zh.md) · [数据与来源](DATA.md) · [19 组配置](matrix.csv) · [本地检查](evidence/README.md)
+[训练情境与验收病例](QUALITY.zh.md) · [实验设计](PROTOCOL.zh.md) · [数据](DATA.md) · [本地记录](evidence/README.md)

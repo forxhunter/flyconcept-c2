@@ -1,0 +1,8 @@
+PASS data: 8 file offsets, 4 paired orders, rendered symbols, labels and reversal
+PASS score: all seven individual failure modes and the all-pass case
+PASS causality: six architectures, future changes, branch isolation and private probes
+PASS audit: genuine update accepted, zero-lr Adam step rejected
+INFO M1 fixed batch loss 0.721943 -> 0.811050 after 12 steps, top-2 set changed 85.9%
+PASS restart: identical next CPU update
+INFO M1 frozen encoder control after 12 steps: 0.716704
+PASS fixed batch LSTM positive control: 0.699356 -> 0.687328 after 12 steps

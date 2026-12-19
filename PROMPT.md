@@ -1,1 +1,1 @@
-请进入 flyconcept-c2 私有仓库的 main 分支或解压随附的 flyconcept-c2.zip，读 KICKOFF.md 顶部 RESTART HERE 和 AGENT.md。按顺序执行 T101、T102，单节点 8 张 H100，一次提交。默认离线重建数据，无须共享凭据。已存在作业先查状态，沿用同一 C2_OUT，不重复启动。回报作业号，完成后返回 T102/report.md、配套结果和原始目录位置。
+进入私有仓库 https://github.com/forxhunter/flyconcept-c2 的 main 分支或解压 flyconcept-c2-verified.zip。先核对现有队列与持久输出目录，已有作业只监控，无在跑作业时可 git pull --ff-only。读 KICKOFF.md 顶部 RESTART HERE 和 AGENT.md，按四步执行。单节点 8 张 H100，仅提交一次 verified.slurm，自动预检、T101 验收、T102 正式训练和交付。可离线恢复数据。回复作业号、卡型、目录，200 步后发 status，500 步存档后发 deep，失败给出阶段和日志，不改实验。完成后返回 T102/report.md、配套表格、final 验收输出及存档位置。

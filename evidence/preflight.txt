@@ -1,0 +1,28 @@
+PRECHECK inputs and schedules
+Verified bf64ecf07707fe0d0baca11a284b250f7e0f51f1afa472553c7ea367a4cb3640
+Verified all eight training shards
+training rows: 16777216 unique training rules: 23568 eight digests OK
+valid 2366 rules
+id 2363 rules
+compose 2332 rules
+count 1396 rules
+parity 494 rules
+matched four schedules at every milestone
+PASS fixture NOT_STARTED 2
+PASS fixture STOPPED 3
+PASS fixture WARMUP_OR_TRANSITION 2
+PASS fixture RUNNING 0
+PASS fixture STALE lanes [7] 3
+PASS fixture invalid loss 4
+PASS fixture nonincreasing 4
+PASS fixture STALE lanes [7] 3
+PASS fixture digest mismatch 4
+PASS data: 8 file offsets, 4 paired orders, rendered symbols, labels and reversal
+PASS score: all seven individual failure modes and the all-pass case
+PASS causality: six architectures, future changes, branch isolation and private probes
+PASS audit: genuine update accepted, zero-lr Adam step rejected
+INFO M1 fixed batch loss 0.721943 -> 0.811050 after 12 steps, top-2 set changed 85.9%
+PASS restart: identical next CPU update
+INFO M1 frozen encoder control after 12 steps: 0.716704
+PASS fixed batch LSTM positive control: 0.699356 -> 0.687328 after 12 steps
+PASS PREFLIGHT
