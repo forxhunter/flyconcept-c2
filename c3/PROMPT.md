@@ -1,0 +1,1 @@
+请用已有权限克隆 https://github.com/forxhunter/flyconcept-c2.git 的 main 分支，或在没有运行中任务的干净副本上执行 `git pull --ff-only`。先读 `c3/AGENT.md`，按 `c3/KICKOFF.md` 的四步在单节点 8×H100 上只运行一次 C3。数据自动离线重建，勿启动旧 C2。回报作业号、八卡预检和正式训练首次深度检查，持续到封存并回传 C3-report.tar.gz，保留负结果。若是恢复作业，使用原提交和原输出目录。

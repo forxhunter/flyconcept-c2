@@ -1,0 +1,28 @@
+CHECK original shards + C3 schedules
+part-00.npy
+part-01.npy
+part-02.npy
+part-03.npy
+part-04.npy
+part-05.npy
+part-06.npy
+part-07.npy
+Verified all eight training shards
+PASS input digests, fixtures, 8 lanes, 4 tiers and primary pool partition
+PASS duration/order, equal counts, matched noise, clean K5, J truth table, 8 model histories
+PASS dormant optimizer rejected, exact CPU restart
+PASS locked analysis: positive, harm, uncertain, stronger K5 and negative fixtures
+PASS fixture NOT_STARTED 2
+PASS fixture STOPPED 3
+PASS fixture WARMUP_OR_TRANSITION 2
+PASS fixture RUNNING 0
+PASS fixture STALE lanes [7] 3
+PASS fixture invalid loss 4
+PASS fixture nonincreasing 4
+PASS fixture STALE lanes [7] 3
+PASS fixture digest mismatch 4
+PASS PREFLIGHT
+Frozen common steps [4]
+Complete local_cpu/report.md
+PASS SMOKE_ONLY lanes 1 milestones [4] seed rows 112
+Research decision: SMOKE_ONLY

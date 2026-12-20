@@ -1,5 +1,7 @@
 # FlyConcept C2
 
+新一轮八卡机制实验请从 [c3/KICKOFF.md](c3/KICKOFF.md) 进入。下方仍是已冻结的 C2 任务。
+
 从 [KICKOFF.md](KICKOFF.md) 开始。交接时使用 [PROMPT.md](PROMPT.md)。这是独立实验，保留旧版。
 
 - [运行约定](AGENT.md) 与 [T101](tasks/T101.md)、[T102](tasks/T102.md)

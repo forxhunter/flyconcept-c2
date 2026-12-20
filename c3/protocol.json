@@ -1,0 +1,13 @@
+{
+ "name":"FlyConcept-C3-v1","training_hours":56,"total_hours":60,
+ "seeds":[8301,8302,8303,8304,8305,8306,8307,8308],
+ "batch":512,"eval_batch":256,"steps":[512,4096,16384,65536,262144,524288],
+ "primary_step":4096,
+ "models":["both","hard","read","erase","no_trace","dual","lstm","transformer"],
+ "controls":["K1","K2","K3","K4","K5","K6","K7","K8"],
+ "test_sets":["duration","order","noisy_duration","noisy_order","percept","fly","compose"],
+ "train_n":16777216,"test_n":4096,"valid_n":1024,
+ "lr":0.003,"sequence_lr":0.0005,"clip":1.0,"checkpoint":500,"log":100,
+ "metrics":["J","initial","fast1","fast2","recover","durable","harm","null_wrong","paired_end","route","known","unseen","null_fast_wrong"],
+ "primary":"4096 steps. Equal-weight duration and order paired J for both vs hard and every K1..K8. Worst paired margin >= 2pp, all simultaneous lower bounds > 0, harm and null_wrong guardrails. No replacement."
+}
