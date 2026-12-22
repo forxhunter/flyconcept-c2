@@ -1,0 +1,95 @@
+method_id,method,arm,parameters,proposal,position,counter_fraction,loss,training,true_end,control,round0_steps,paired_seeds
+1,因果 Transformer,free_shift_original,25212929,free,shift,0,max,default,0,,4096,8
+1,因果 Transformer,free_shift_counter,25212929,free,shift,0.5,max,default,0,free_shift_original,4096,8
+1,因果 Transformer,mask_shift_original,25212929,mask,shift,0,max,default,0,,4096,8
+1,因果 Transformer,mask_shift_counter,25212929,mask,shift,0.5,max,default,0,mask_shift_original,4096,8
+1,因果 Transformer,free_center_original,25212929,free,center,0,max,default,0,,4096,8
+1,因果 Transformer,free_center_counter,25212929,free,center,0.5,max,default,0,free_center_original,4096,8
+1,因果 Transformer,mask_center_original,25212929,mask,center,0,max,default,0,,4096,8
+1,因果 Transformer,mask_center_counter,25212929,mask,center,0.5,max,default,0,mask_center_original,4096,8
+2,最近 16 位多层感知机,local_shift_original,268033,free,shift,0,max,default,0,,4096,8
+2,最近 16 位多层感知机,local_shift_counter,268033,free,shift,0.5,max,default,0,local_shift_original,4096,8
+3,固定滞后向量拼接,lags_shift_original,308993,free,shift,0,max,default,0,,4096,8
+3,固定滞后向量拼接,lags_shift_counter,308993,free,shift,0.5,max,default,0,lags_shift_original,4096,8
+4,历史前缀均值,prefix_shift_original,399617,free,shift,0,max,default,0,,4096,8
+4,历史前缀均值,prefix_shift_counter,399617,free,shift,0.5,max,default,0,prefix_shift_original,4096,8
+5,多尺度滑动平均,windows_shift_original,1189121,free,shift,0,max,default,0,,4096,8
+5,多尺度滑动平均,windows_shift_counter,1189121,free,shift,0.5,max,default,0,windows_shift_original,4096,8
+6,扩张残差时序卷积,tcn_shift_original,2241793,free,shift,0,max,default,0,,4096,8
+6,扩张残差时序卷积,tcn_shift_counter,2241793,free,shift,0.5,max,default,0,tcn_shift_original,4096,8
+7,双层 GRU,gru_shift_original,1057537,free,shift,0,max,default,0,,4096,8
+7,双层 GRU,gru_shift_counter,1057537,free,shift,0.5,max,default,0,gru_shift_original,4096,8
+8,双层 LSTM,lstm_shift_original,1320705,free,shift,0,max,default,0,,4096,8
+8,双层 LSTM,lstm_shift_counter,1320705,free,shift,0.5,max,default,0,lstm_shift_original,4096,8
+9,128 位逻辑回归,linear_shift_original,129,free,shift,0,max,default,0,,4096,8
+9,128 位逻辑回归,linear_shift_counter,129,free,shift,0.5,max,default,0,linear_shift_original,4096,8
+10,二阶因子分解机,factor_shift_original,2177,free,shift,0,max,default,0,,4096,8
+10,二阶因子分解机,factor_shift_counter,2177,free,shift,0.5,max,default,0,factor_shift_original,4096,8
+11,径向基网络,rbf_shift_original,4225,free,shift,0,max,default,0,,4096,8
+11,径向基网络,rbf_shift_counter,4225,free,shift,0.5,max,default,0,rbf_shift_original,4096,8
+12,Elman 循环网络,elman_shift_original,101249,free,shift,0,max,default,0,,4096,8
+12,Elman 循环网络,elman_shift_counter,101249,free,shift,0.5,max,default,0,elman_shift_original,4096,8
+13,固定随机循环储备池,reservoir_shift_original,101249,free,shift,0,max,default,0,,4096,8
+13,固定随机循环储备池,reservoir_shift_counter,101249,free,shift,0.5,max,default,0,reservoir_shift_original,4096,8
+14,普通因果卷积,cnn_shift_original,560513,free,shift,0,max,default,0,,4096,8
+14,普通因果卷积,cnn_shift_counter,560513,free,shift,0.5,max,default,0,cnn_shift_original,4096,8
+15,门控扩张卷积,wave_shift_original,1380993,free,shift,0,max,default,0,,4096,8
+15,门控扩张卷积,wave_shift_counter,1380993,free,shift,0.5,max,default,0,wave_shift_original,4096,8
+16,深度可分离时序卷积,depthwise_shift_original,154625,free,shift,0,max,default,0,,4096,8
+16,深度可分离时序卷积,depthwise_shift_counter,154625,free,shift,0.5,max,default,0,depthwise_shift_original,4096,8
+17,并行多尺度卷积,inception_shift_original,494721,free,shift,0,max,default,0,,4096,8
+17,并行多尺度卷积,inception_shift_counter,494721,free,shift,0.5,max,default,0,inception_shift_original,4096,8
+18,多尺度 Haar 差分,haar_shift_original,37505,free,shift,0,max,default,0,,4096,8
+18,多尺度 Haar 差分,haar_shift_counter,37505,free,shift,0.5,max,default,0,haar_shift_original,4096,8
+19,截断指数平滑,ema_shift_original,37505,free,shift,0,max,default,0,,4096,8
+19,截断指数平滑,ema_shift_counter,37505,free,shift,0.5,max,default,0,ema_shift_original,4096,8
+20,游程与最长连续长度,run_shift_original,36481,free,shift,0,max,default,0,,4096,8
+20,游程与最长连续长度,run_shift_counter,36481,free,shift,0.5,max,default,0,run_shift_original,4096,8
+21,二状态转移概率,transition_shift_original,36481,free,shift,0,max,default,0,,4096,8
+21,二状态转移概率,transition_shift_counter,36481,free,shift,0.5,max,default,0,transition_shift_original,4096,8
+22,滞后自相关,period_shift_original,39297,free,shift,0,max,default,0,,4096,8
+22,滞后自相关,period_shift_counter,39297,free,shift,0.5,max,default,0,period_shift_original,4096,8
+23,六位跨间距相似度,lagmatch_shift_original,60289,free,shift,0,max,default,0,,4096,8
+23,六位跨间距相似度,lagmatch_shift_counter,60289,free,shift,0.5,max,default,0,lagmatch_shift_original,4096,8
+24,累积和变化检测,cusum_shift_original,36481,free,shift,0,max,default,0,,4096,8
+24,累积和变化检测,cusum_shift_counter,36481,free,shift,0.5,max,default,0,cusum_shift_original,4096,8
+25,历史前缀方差,variance_shift_original,68225,free,shift,0,max,default,0,,4096,8
+25,历史前缀方差,variance_shift_counter,68225,free,shift,0.5,max,default,0,variance_shift_original,4096,8
+26,历史前缀最大值,maxpool_shift_original,68225,free,shift,0,max,default,0,,4096,8
+26,历史前缀最大值,maxpool_shift_counter,68225,free,shift,0.5,max,default,0,maxpool_shift_original,4096,8
+27,学习加权前缀池化,weighted_shift_original,68354,free,shift,0,max,default,0,,4096,8
+27,学习加权前缀池化,weighted_shift_counter,68354,free,shift,0.5,max,default,0,weighted_shift_original,4096,8
+28,核线性注意力,linattn_shift_original,117761,free,shift,0,max,default,0,,4096,8
+28,核线性注意力,linattn_shift_counter,117761,free,shift,0.5,max,default,0,linattn_shift_original,4096,8
+29,软类别累计频率,prototype_shift_original,41617,free,shift,0,max,default,0,,4096,8
+29,软类别累计频率,prototype_shift_counter,41617,free,shift,0.5,max,default,0,prototype_shift_original,4096,8
+30,分块 GRU,blockgru_shift_original,169473,free,shift,0,max,default,0,,4096,8
+30,分块 GRU,blockgru_shift_counter,169473,free,shift,0.5,max,default,0,blockgru_shift_original,4096,8
+31,分块因果注意力,patch_shift_original,152833,free,shift,0,max,default,0,,4096,8
+31,分块因果注意力,patch_shift_counter,152833,free,shift,0.5,max,default,0,patch_shift_original,4096,8
+32,卷积加 GRU,hybrid_shift_original,282113,free,shift,0,max,default,0,,4096,8
+32,卷积加 GRU,hybrid_shift_counter,282113,free,shift,0.5,max,default,0,hybrid_shift_original,4096,8
+1,因果 Transformer,free_shift_rank,25212929,free,shift,0.5,rank,default,0,free_shift_counter,4096,8
+1,因果 Transformer,free_shift_top4,25212929,free,shift,0.5,top4,default,0,free_shift_counter,4096,8
+1,因果 Transformer,free_shift_protect,25212929,free,shift,0.5,protect,default,0,free_shift_counter,4096,8
+1,因果 Transformer,free_shift_prefix,25212929,free,shift,0.5,prefix,default,0,free_shift_counter,4096,8
+1,因果 Transformer,free_shift_window,25212929,free,shift,0.5,window,default,1,free_shift_counter,4096,8
+1,因果 Transformer,free_shift_curriculum,25212929,free,shift,0.5,max,curriculum,0,free_shift_counter,4096,8
+1,因果 Transformer,free_shift_burst,25212929,free,shift,0.5,max,burst,0,free_shift_counter,4096,8
+1,因果 Transformer,free_shift_cosine,25212929,free,shift,0.5,max,cosine,0,free_shift_counter,4096,8
+6,扩张残差时序卷积,tcn_shift_rank,2241793,free,shift,0.5,rank,default,0,tcn_shift_counter,4096,8
+6,扩张残差时序卷积,tcn_shift_top4,2241793,free,shift,0.5,top4,default,0,tcn_shift_counter,4096,8
+6,扩张残差时序卷积,tcn_shift_protect,2241793,free,shift,0.5,protect,default,0,tcn_shift_counter,4096,8
+6,扩张残差时序卷积,tcn_shift_prefix,2241793,free,shift,0.5,prefix,default,0,tcn_shift_counter,4096,8
+6,扩张残差时序卷积,tcn_shift_window,2241793,free,shift,0.5,window,default,1,tcn_shift_counter,4096,8
+6,扩张残差时序卷积,tcn_shift_curriculum,2241793,free,shift,0.5,max,curriculum,0,tcn_shift_counter,4096,8
+6,扩张残差时序卷积,tcn_shift_burst,2241793,free,shift,0.5,max,burst,0,tcn_shift_counter,4096,8
+6,扩张残差时序卷积,tcn_shift_cosine,2241793,free,shift,0.5,max,cosine,0,tcn_shift_counter,4096,8
+7,双层 GRU,gru_shift_rank,1057537,free,shift,0.5,rank,default,0,gru_shift_counter,4096,8
+7,双层 GRU,gru_shift_top4,1057537,free,shift,0.5,top4,default,0,gru_shift_counter,4096,8
+7,双层 GRU,gru_shift_protect,1057537,free,shift,0.5,protect,default,0,gru_shift_counter,4096,8
+7,双层 GRU,gru_shift_prefix,1057537,free,shift,0.5,prefix,default,0,gru_shift_counter,4096,8
+7,双层 GRU,gru_shift_window,1057537,free,shift,0.5,window,default,1,gru_shift_counter,4096,8
+7,双层 GRU,gru_shift_curriculum,1057537,free,shift,0.5,max,curriculum,0,gru_shift_counter,4096,8
+7,双层 GRU,gru_shift_burst,1057537,free,shift,0.5,max,burst,0,gru_shift_counter,4096,8
+7,双层 GRU,gru_shift_cosine,1057537,free,shift,0.5,max,cosine,0,gru_shift_counter,4096,8
